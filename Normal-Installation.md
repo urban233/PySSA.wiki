@@ -12,7 +12,9 @@ The PySSA installation package is approximately **10 GB** in size, taking **seve
 <div id='header' align='center'>
   <img src='https://github.com/urban233/PySSA/blob/main/assets/wiki_images/install_1.png' width='1000'/>
 </div>
-and selecting _Extract All.._.
+
+and selecting _Extract All ..._.
+
 <div id='header' align='center'>
   <img src='https://github.com/urban233/PySSA/blob/main/assets/wiki_images/install_2.png' width='1000'/>
 </div>
@@ -47,7 +49,7 @@ and selecting _Extract All.._.
   <img src='https://github.com/urban233/PySSA/blob/main/assets/wiki_images/install_8.png' width='750'/>
 </div>
 
-10. Wait for the installation to finish (This step takes around **10 minutes** to complete)
+10. Wait for the installation to finish (This step takes around **10 minutes** to complete).
 <div id='header' align='center'>
   <img src='https://github.com/urban233/PySSA/blob/main/assets/wiki_images/install_9.png' width='750'/>
 </div>
@@ -129,7 +131,7 @@ and selecting _Extract All.._.
 </div>
 
 ## Step 5 - Start PySSA
-1. To start PySSA double-click on the provided desktop icon.
+1. To start PySSA, double-click on the provided desktop icon.
 <div id='header' align='center'>
   <img src='https://github.com/urban233/PySSA/blob/main/assets/wiki_images/install_23.png' width='600'/>
 </div>
