@@ -4,7 +4,7 @@ The PySSA installation package is approximately **10 GB** in size, taking **seve
 <!-- In order to install all three components the _PySSA Component Installer_ must be used. -->
 
 ## Step 1 - Install PySSA Component Installer
-1. Download the _full_pyssa_installer_2024.07.2_setup.zip_. Click [here]() to automatically start the download. The download will take several minutes to download depending on your internet connection.
+1. Download the _full_pyssa_installer_2024.07.2_setup.zip_. Click [here](https://zenodo.org/records/12687296/files/full_pyssa_installer_2024.07.2_setup.zip?download=1) to automatically start the download. The download will take several minutes to download depending on your internet connection.
 
 2. After the download finished open a Windows explorer window and navigate to _Downloads_.
 
