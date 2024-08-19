@@ -12,6 +12,7 @@ This use case outlines the validation of ColabFold's prediction capabilities thr
 </div>
 
 ## Use Case 2
+This use case illustrates the process of predicting and analyzing a mutated BMP2 protein, which is then compared against the wild-type protein. The analysis entails evaluating the structural differences of residues that are involved in key interactions with BMPR-1 receptors. The results demonstrate that while the BMP2 variant's structure is largely aligned with the wild type, there are notable differences in critical residue distances.
 <div id='header' align='center'>
 <a href="https://w-hs.sciebo.de/s/SHfI0MIho7eSeF5">
 <img src='https://github.com/urban233/PySSA/blob/main/assets/wiki_images/use_cases/use_case_2_preview.png' width='800'/>
