@@ -20,6 +20,7 @@ This use case illustrates the process of predicting and analyzing a mutated BMP2
 </div>
 
 ## Use Case 3
+In this third use case, the objective is to generate a detailed image of the tryptophan 31 residue from the BMP2 wild-type and BMP2-2Hep-7M variant proteins, with a particular focus on its side-chain atoms. The process begins with opening the relevant protein pair in PyMOL, followed by the selection and zooming in on the tryptophan residue. Thereafter, the view and transparency are adjusted, and finally, a high-quality, ray-traced image is saved.
 <div id='header' align='center'>
 <a href="https://w-hs.sciebo.de/s/ef6bim1oo4XeraB">
 <img src='https://github.com/urban233/PySSA/blob/main/assets/wiki_images/use_cases/use_case_3_preview.png' width='800'/>
