@@ -4,7 +4,7 @@ This page contains links to all three use cases. These may be viewed directly in
 The following section presents the three available use cases for streaming. Upon clicking on a use case, users will be redirected to a [Sciebo](https://hochschulcloud.nrw/) website containing the relevant video. Users may then either watch the video directly or download it. Additionally, each use case can be downloaded from the [Download](#Download) section.
 
 ## Use Case 1
-This use case outlines the validation of a prediction method for the BMP2 protein, utilising ColabFold to evaluate a predicted monomeric BMP2 structure against a reference protein (6OMN) elucidated by X-ray crystallography. The analysis focuses on structural alignment, RMSD values, and crucial residues for receptor interaction, demonstrating that while the majority of the structure is accurately predicted, some essential residues exhibit deviations that may impact the protein's functionality.
+This use case outlines the validation of ColabFold's prediction capabilities through the prediction of the monomeric BMP2 structure and a comparison with a reference protein (6OMN) elucidated by X-ray crystallography. The analysis is centered on structural alignment, RMSD value, and crucial residues for receptor interaction. The results demonstrate that while the majority of the structure is accurately predicted, some essential residues exhibit reasonable deviations.
 <div id='header' align='center'>
 <a href="https://w-hs.sciebo.de/s/o6vMwrlWeZgzMpP">
 <img src='https://github.com/urban233/PySSA/blob/main/assets/wiki_images/use_cases/use_case_1_preview.png' width='800'/>
